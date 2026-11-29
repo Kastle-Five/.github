@@ -4,7 +4,9 @@
 
 <br>
 
-Kastle Five makes software in Rotterdam, around cybersecurity and privacy. It runs three products:
+Kastle Five makes software in Rotterdam, around cybersecurity and privacy. It deeply values tradition and the geological environment: the rock, water and land everything is built on.
+
+It runs three products:
 
 **ActivePray**  ·  prayer times for iPhone across Judaism, Christianity and Islam. Free, with no ads and no tracking.  ·  [activepray.com](https://activepray.com)
 
