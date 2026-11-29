@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" alt="Kastle Five: ActivePray, KryBird, KryKlear" width="100%">
+  <img src="banner.png" alt="Kastle Five: ActivePray, KryBird, KryKlear" width="100%">
 </p>
 
 <br>
