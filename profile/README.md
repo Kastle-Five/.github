@@ -1,15 +1,17 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kastle-Five/.github/807a9f1dbed51b178d3ca848919d9bb9feebd283/profile/banner.png" alt="AI writes the code. K5 tests, hunts and guards it. Kastle Five" width="100%">
+  <img src="banner.png" alt="Kastle Five: ActivePray, KryBird, KryKlear" width="100%">
 </p>
 
 <br>
 
-K5 is a private developer workspace that runs on your Mac.
+Kastle Five makes software in Rotterdam, around cybersecurity and privacy. It runs three products:
 
-Kastle Five makes software in Rotterdam, around cybersecurity and privacy.
+**ActivePray**  ·  prayer times for iPhone across Judaism, Christianity and Islam. Free, with no ads and no tracking.  ·  [activepray.com](https://activepray.com)
+
+**KryBird**  ·  the security tool. It hides your Mac on public Wi-Fi, and tells your iPhone through iCloud when something needs you.  ·  in development
+
+**KryKlear**  ·  the dev tool. It checks your website or app the way a visitor or an attacker sees it, and helps you fix it, with every change waiting for your OK. On your Mac.  ·  in development
 
 <br>
 
-**K5**  ·  [kastlefive.dev](https://kastlefive.dev)
-
-**ActivePray**  ·  daily prayer for Judaism, Christianity and Islam, on iPhone  ·  [activepray.com](https://activepray.com)
+[kastlefive.dev](https://kastlefive.dev)
